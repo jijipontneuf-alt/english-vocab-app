@@ -1,0 +1,7716 @@
+[
+  {
+    "english": "abandon",
+    "japanese": "見捨てる・放棄する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "absorb",
+    "japanese": "吸収する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accept",
+    "japanese": "受け入れる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "achieve",
+    "japanese": "達成する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adapt",
+    "japanese": "適応する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "add",
+    "japanese": "加える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "admire",
+    "japanese": "感心する・賞賛する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "admit",
+    "japanese": "認める・入場を許可する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adopt",
+    "japanese": "採用する・養子にする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "advise",
+    "japanese": "助言する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "affect",
+    "japanese": "影響する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "agree",
+    "japanese": "同意する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "allow",
+    "japanese": "許可する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "announce",
+    "japanese": "発表する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "apologize",
+    "japanese": "謝る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "appear",
+    "japanese": "現れる・〜のように見える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "apply",
+    "japanese": "申し込む・適用する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "appreciate",
+    "japanese": "感謝する・高く評価する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "argue",
+    "japanese": "議論する・言い争う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "arrange",
+    "japanese": "手配する・並べる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ask",
+    "japanese": "尋ねる・頼む",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "assist",
+    "japanese": "手伝う・助ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "assume",
+    "japanese": "〜だと思う・仮定する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attack",
+    "japanese": "攻撃する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attempt",
+    "japanese": "試みる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attend",
+    "japanese": "出席する・通う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attract",
+    "japanese": "引き付ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "avoid",
+    "japanese": "避ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "become",
+    "japanese": "〜になる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "believe",
+    "japanese": "信じる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "belong",
+    "japanese": "属する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "blame",
+    "japanese": "非難する・〜のせいにする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "borrow",
+    "japanese": "借りる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "break",
+    "japanese": "壊す・破る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "bring",
+    "japanese": "持ってくる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "build",
+    "japanese": "建てる・築く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "calculate",
+    "japanese": "計算する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "call",
+    "japanese": "呼ぶ・電話する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "care",
+    "japanese": "気にかける・世話をする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "carry",
+    "japanese": "運ぶ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "catch",
+    "japanese": "捕まえる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cause",
+    "japanese": "引き起こす",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "celebrate",
+    "japanese": "祝う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "change",
+    "japanese": "変える・変わる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "charge",
+    "japanese": "請求する・充電する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "check",
+    "japanese": "確認する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "choose",
+    "japanese": "選ぶ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "climb",
+    "japanese": "登る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "collect",
+    "japanese": "集める",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "communicate",
+    "japanese": "伝える・連絡する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "compare",
+    "japanese": "比べる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "compete",
+    "japanese": "競争する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "complain",
+    "japanese": "不満を言う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "complete",
+    "japanese": "完成させる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "concentrate",
+    "japanese": "集中する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "concern",
+    "japanese": "心配させる・関係する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "connect",
+    "japanese": "つなぐ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consider",
+    "japanese": "考慮する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "contain",
+    "japanese": "含む",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "continue",
+    "japanese": "続ける・続く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "contribute",
+    "japanese": "貢献する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "control",
+    "japanese": "制御する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "convince",
+    "japanese": "説得する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cooperate",
+    "japanese": "協力する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "count",
+    "japanese": "数える・重要である",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cover",
+    "japanese": "覆う・報道する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "create",
+    "japanese": "創る・作る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "damage",
+    "japanese": "損傷を与える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "decide",
+    "japanese": "決める",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "decrease",
+    "japanese": "減る・減らす",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "deliver",
+    "japanese": "届ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "depend",
+    "japanese": "依存する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "describe",
+    "japanese": "説明する・描写する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "design",
+    "japanese": "設計する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "develop",
+    "japanese": "発展する・開発する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "disappear",
+    "japanese": "消える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "discover",
+    "japanese": "発見する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "discuss",
+    "japanese": "話し合う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "divide",
+    "japanese": "分ける・割る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "drive",
+    "japanese": "運転する・駆り立てる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "drop",
+    "japanese": "落とす・やめる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "earn",
+    "japanese": "稼ぐ・得る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "educate",
+    "japanese": "教育する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "encourage",
+    "japanese": "励ます",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "enjoy",
+    "japanese": "楽しむ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "enter",
+    "japanese": "入る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "establish",
+    "japanese": "設立する・確立する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "exchange",
+    "japanese": "交換する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "expect",
+    "japanese": "期待する・予想する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "experience",
+    "japanese": "経験する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "explain",
+    "japanese": "説明する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "explore",
+    "japanese": "探検する・調査する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "express",
+    "japanese": "表現する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "extend",
+    "japanese": "延ばす・広げる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "face",
+    "japanese": "直面する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fail",
+    "japanese": "失敗する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fall",
+    "japanese": "落ちる・倒れる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "feel",
+    "japanese": "感じる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fight",
+    "japanese": "戦う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "find",
+    "japanese": "見つける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "finish",
+    "japanese": "終える・終わる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "follow",
+    "japanese": "従う・ついていく",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "force",
+    "japanese": "強制する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "forget",
+    "japanese": "忘れる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "form",
+    "japanese": "形成する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fund",
+    "japanese": "資金を提供する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "gain",
+    "japanese": "得る・増加する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "gather",
+    "japanese": "集める・集まる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "give",
+    "japanese": "与える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "grow",
+    "japanese": "育つ・成長する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "guide",
+    "japanese": "案内する・導く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "handle",
+    "japanese": "扱う・処理する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "happen",
+    "japanese": "起こる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "help",
+    "japanese": "助ける・手伝う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "hold",
+    "japanese": "持つ・開催する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "identify",
+    "japanese": "特定する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ignore",
+    "japanese": "無視する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "imagine",
+    "japanese": "想像する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "improve",
+    "japanese": "改善する・上達する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "include",
+    "japanese": "含む",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "increase",
+    "japanese": "増える・増やす",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "influence",
+    "japanese": "影響を与える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "inform",
+    "japanese": "知らせる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "introduce",
+    "japanese": "紹介する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "invest",
+    "japanese": "投資する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "invite",
+    "japanese": "招待する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "join",
+    "japanese": "参加する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "judge",
+    "japanese": "判断する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "keep",
+    "japanese": "保つ・続ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "know",
+    "japanese": "知っている",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lack",
+    "japanese": "欠いている",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lead",
+    "japanese": "導く・先頭に立つ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "learn",
+    "japanese": "学ぶ・覚える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "leave",
+    "japanese": "去る・残す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lend",
+    "japanese": "貸す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "limit",
+    "japanese": "制限する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "listen",
+    "japanese": "聴く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "live",
+    "japanese": "生きる・住む",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "look",
+    "japanese": "見る・〜のように見える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lose",
+    "japanese": "失う・負ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "manage",
+    "japanese": "管理する・なんとかする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mean",
+    "japanese": "意味する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "measure",
+    "japanese": "測る・計る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "meet",
+    "japanese": "会う・満たす",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mention",
+    "japanese": "言及する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mind",
+    "japanese": "気にする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "miss",
+    "japanese": "逃す・恋しく思う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "move",
+    "japanese": "動かす・引っ越す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "need",
+    "japanese": "必要とする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "notice",
+    "japanese": "気づく",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "observe",
+    "japanese": "観察する・気づく",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "obtain",
+    "japanese": "得る・手に入れる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "offer",
+    "japanese": "提供する・申し出る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "open",
+    "japanese": "開ける・開く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "organize",
+    "japanese": "組織する・整理する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "overcome",
+    "japanese": "克服する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "participate",
+    "japanese": "参加する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "perform",
+    "japanese": "実行する・演じる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "plant",
+    "japanese": "植える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pollute",
+    "japanese": "汚染する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "practice",
+    "japanese": "練習する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "predict",
+    "japanese": "予言する・予測する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "prefer",
+    "japanese": "〜のほうが好きだ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "prepare",
+    "japanese": "準備する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "prevent",
+    "japanese": "防ぐ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "produce",
+    "japanese": "生産する・作る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "protect",
+    "japanese": "守る・保護する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "prove",
+    "japanese": "証明する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "provide",
+    "japanese": "提供する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "publish",
+    "japanese": "出版する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "realize",
+    "japanese": "気づく・実現する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "receive",
+    "japanese": "受け取る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "recognize",
+    "japanese": "認識する・認める",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reduce",
+    "japanese": "減らす",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "refuse",
+    "japanese": "断る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "relate",
+    "japanese": "関係する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "remain",
+    "japanese": "残る・〜のままである",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "remember",
+    "japanese": "覚えている・思い出す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "repeat",
+    "japanese": "繰り返す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "replace",
+    "japanese": "取り替える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "require",
+    "japanese": "必要とする・要求する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "research",
+    "japanese": "研究する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "respect",
+    "japanese": "尊敬する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "return",
+    "japanese": "戻る・返す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rise",
+    "japanese": "上がる・昇る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "run",
+    "japanese": "走る・経営する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "save",
+    "japanese": "救う・節約する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "search",
+    "japanese": "探す・検索する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "seem",
+    "japanese": "〜のように見える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "send",
+    "japanese": "送る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "share",
+    "japanese": "共有する・分かち合う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "show",
+    "japanese": "見せる・示す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "solve",
+    "japanese": "解決する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "spread",
+    "japanese": "広がる・広める",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "start",
+    "japanese": "始める・始まる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "stop",
+    "japanese": "止まる・止める",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "study",
+    "japanese": "勉強する・研究する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "succeed",
+    "japanese": "成功する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "suffer",
+    "japanese": "苦しむ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "suggest",
+    "japanese": "提案する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "supply",
+    "japanese": "供給する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "support",
+    "japanese": "支援する・支持する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "survive",
+    "japanese": "生き残る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "take",
+    "japanese": "取る・連れて行く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "teach",
+    "japanese": "教える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "tend",
+    "japanese": "〜しがちだ・世話する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "think",
+    "japanese": "考える・思う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "throw",
+    "japanese": "投げる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "treat",
+    "japanese": "扱う・治療する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "try",
+    "japanese": "試みる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "turn",
+    "japanese": "回る・変わる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "understand",
+    "japanese": "理解する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "use",
+    "japanese": "使う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "visit",
+    "japanese": "訪問する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wait",
+    "japanese": "待つ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "waste",
+    "japanese": "無駄にする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "work",
+    "japanese": "働く・機能する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "worry",
+    "japanese": "心配する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wonder",
+    "japanese": "〜だろうかと思う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "abolish",
+    "japanese": "廃止する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accelerate",
+    "japanese": "加速する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accompany",
+    "japanese": "〜に同伴する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accumulate",
+    "japanese": "蓄積する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "acknowledge",
+    "japanese": "認める・謝意を示す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "acquire",
+    "japanese": "習得する・取得する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "address",
+    "japanese": "取り組む・演説する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "allocate",
+    "japanese": "割り当てる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "alter",
+    "japanese": "変える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "analyze",
+    "japanese": "分析する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "anticipate",
+    "japanese": "予期する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "associate",
+    "japanese": "関連付ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "behave",
+    "japanese": "振る舞う",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "benefit",
+    "japanese": "恩恵を受ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "broaden",
+    "japanese": "広げる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "challenge",
+    "japanese": "挑戦する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "classify",
+    "japanese": "分類する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "combine",
+    "japanese": "結合する・組み合わせる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "confirm",
+    "japanese": "確認する・確証する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consume",
+    "japanese": "消費する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "defend",
+    "japanese": "守る・弁護する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "define",
+    "japanese": "定義する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "demonstrate",
+    "japanese": "実証する・デモする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "detect",
+    "japanese": "発見する・検出する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "determine",
+    "japanese": "決定する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "distinguish",
+    "japanese": "区別する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dominate",
+    "japanese": "支配する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "eliminate",
+    "japanese": "排除する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "emerge",
+    "japanese": "現れる・台頭する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "emphasize",
+    "japanese": "強調する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "enable",
+    "japanese": "可能にする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "enhance",
+    "japanese": "高める",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ensure",
+    "japanese": "確保する・保証する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "evaluate",
+    "japanese": "評価する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "evolve",
+    "japanese": "進化する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "exceed",
+    "japanese": "超える",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "examine",
+    "japanese": "調べる・診察する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "expose",
+    "japanese": "さらす・暴露する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "focus",
+    "japanese": "集中する・焦点を当てる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "generate",
+    "japanese": "生み出す・発生させる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "illustrate",
+    "japanese": "説明する・挿絵を描く",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "implement",
+    "japanese": "実施する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "indicate",
+    "japanese": "示す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "interpret",
+    "japanese": "解釈する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "investigate",
+    "japanese": "調査する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "maintain",
+    "japanese": "維持する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "modify",
+    "japanese": "修正する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "motivate",
+    "japanese": "動機づける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "negotiate",
+    "japanese": "交渉する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "oppose",
+    "japanese": "反対する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "perceive",
+    "japanese": "知覚する・理解する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "preserve",
+    "japanese": "保存する・守る",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "promote",
+    "japanese": "促進する・昇進させる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pursue",
+    "japanese": "追求する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reflect",
+    "japanese": "反映する・反省する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "regulate",
+    "japanese": "規制する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reinforce",
+    "japanese": "強化する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rely",
+    "japanese": "頼る・信頼する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "represent",
+    "japanese": "表す・代表する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "resist",
+    "japanese": "抵抗する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "respond",
+    "japanese": "反応する・応答する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "restore",
+    "japanese": "回復させる・復元する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reveal",
+    "japanese": "明らかにする",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "select",
+    "japanese": "選ぶ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "separate",
+    "japanese": "分ける・分かれる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "serve",
+    "japanese": "仕える・役立つ",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "settle",
+    "japanese": "解決する・定住する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "simplify",
+    "japanese": "単純化する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "stimulate",
+    "japanese": "刺激する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "strengthen",
+    "japanese": "強化する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "submit",
+    "japanese": "提出する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "transform",
+    "japanese": "変容させる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "transmit",
+    "japanese": "伝達する・送信する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "undergo",
+    "japanese": "経験する・受ける",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "utilize",
+    "japanese": "活用する",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "vary",
+    "japanese": "様々である・変わる",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "withdraw",
+    "japanese": "撤退する・引き出す",
+    "category": "動詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ability",
+    "japanese": "能力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "absence",
+    "japanese": "不在・欠如",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accident",
+    "japanese": "事故",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "achievement",
+    "japanese": "達成・業績",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "activity",
+    "japanese": "活動",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "advantage",
+    "japanese": "利点・有利",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "advertisement",
+    "japanese": "広告",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "advice",
+    "japanese": "助言",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "age",
+    "japanese": "年齢・時代",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "agriculture",
+    "japanese": "農業",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "aim",
+    "japanese": "目的・目標",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "amount",
+    "japanese": "量・金額",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ancestor",
+    "japanese": "先祖",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "anger",
+    "japanese": "怒り",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "announcement",
+    "japanese": "発表・お知らせ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "answer",
+    "japanese": "答え",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "anxiety",
+    "japanese": "不安",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "area",
+    "japanese": "地域・分野",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "argument",
+    "japanese": "議論・言い争い",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "art",
+    "japanese": "芸術",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "article",
+    "japanese": "記事・条項",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "atmosphere",
+    "japanese": "大気・雰囲気",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attention",
+    "japanese": "注意・注目",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attitude",
+    "japanese": "態度・姿勢",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "audience",
+    "japanese": "観客・聴衆",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "author",
+    "japanese": "著者",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "background",
+    "japanese": "背景・経歴",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "barrier",
+    "japanese": "障壁・壁",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "behavior",
+    "japanese": "行動・振る舞い",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "belief",
+    "japanese": "信念・信仰",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "benefit",
+    "japanese": "利益・恩恵",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "birth",
+    "japanese": "誕生",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "budget",
+    "japanese": "予算",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "campaign",
+    "japanese": "運動・キャンペーン",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "capacity",
+    "japanese": "容量・能力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "career",
+    "japanese": "職業・経歴",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cause",
+    "japanese": "原因・大義",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "century",
+    "japanese": "世紀",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "challenge",
+    "japanese": "挑戦・難題",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "chance",
+    "japanese": "機会・可能性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "character",
+    "japanese": "性格・登場人物",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "charity",
+    "japanese": "慈善活動",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "choice",
+    "japanese": "選択",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "citizen",
+    "japanese": "市民",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "civilization",
+    "japanese": "文明",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "climate",
+    "japanese": "気候",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "community",
+    "japanese": "地域社会・共同体",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "competition",
+    "japanese": "競争・大会",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "concern",
+    "japanese": "心配・関心",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "condition",
+    "japanese": "条件・状態",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "conflict",
+    "japanese": "衝突・対立",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "conservation",
+    "japanese": "保護・保全",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consumer",
+    "japanese": "消費者",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "continent",
+    "japanese": "大陸",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "conversation",
+    "japanese": "会話",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cost",
+    "japanese": "費用・コスト",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "courage",
+    "japanese": "勇気",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "creativity",
+    "japanese": "創造力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "crime",
+    "japanese": "犯罪",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "crisis",
+    "japanese": "危機",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "criticism",
+    "japanese": "批判",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "culture",
+    "japanese": "文化",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cure",
+    "japanese": "治療・治療法",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "custom",
+    "japanese": "習慣・風習",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "damage",
+    "japanese": "損害",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "danger",
+    "japanese": "危険",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "data",
+    "japanese": "データ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "debate",
+    "japanese": "討論",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "decision",
+    "japanese": "決断・決定",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "demand",
+    "japanese": "需要・要求",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "democracy",
+    "japanese": "民主主義",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "destination",
+    "japanese": "目的地",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "development",
+    "japanese": "発展・開発",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "difference",
+    "japanese": "違い・差",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "difficulty",
+    "japanese": "困難",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "disaster",
+    "japanese": "災害・大惨事",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "discovery",
+    "japanese": "発見",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "disease",
+    "japanese": "病気",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "distance",
+    "japanese": "距離",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "diversity",
+    "japanese": "多様性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dream",
+    "japanese": "夢",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "drought",
+    "japanese": "干ばつ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "economy",
+    "japanese": "経済",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "education",
+    "japanese": "教育",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "effect",
+    "japanese": "効果・影響",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "effort",
+    "japanese": "努力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "electricity",
+    "japanese": "電気",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "emergency",
+    "japanese": "緊急事態",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "emotion",
+    "japanese": "感情",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "empire",
+    "japanese": "帝国",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "energy",
+    "japanese": "エネルギー",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "environment",
+    "japanese": "環境",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "equality",
+    "japanese": "平等",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "equipment",
+    "japanese": "設備・装置",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "era",
+    "japanese": "時代",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "event",
+    "japanese": "出来事・行事",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "evidence",
+    "japanese": "証拠",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "example",
+    "japanese": "例・手本",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "experience",
+    "japanese": "経験",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "experiment",
+    "japanese": "実験",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "expert",
+    "japanese": "専門家",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "expression",
+    "japanese": "表現",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fact",
+    "japanese": "事実",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "factor",
+    "japanese": "要因・要素",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "failure",
+    "japanese": "失敗",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "famine",
+    "japanese": "飢饉",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "feature",
+    "japanese": "特徴",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "festival",
+    "japanese": "祭り・フェスティバル",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "figure",
+    "japanese": "数字・人物",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "flood",
+    "japanese": "洪水",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "focus",
+    "japanese": "焦点・中心",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "force",
+    "japanese": "力・軍隊",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "freedom",
+    "japanese": "自由",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fuel",
+    "japanese": "燃料",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "function",
+    "japanese": "機能・役割",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "future",
+    "japanese": "未来",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "generation",
+    "japanese": "世代",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "goal",
+    "japanese": "目標・ゴール",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "government",
+    "japanese": "政府",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "growth",
+    "japanese": "成長",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "habitat",
+    "japanese": "生息地",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "happiness",
+    "japanese": "幸福",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "harm",
+    "japanese": "害・危害",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "harvest",
+    "japanese": "収穫",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "health",
+    "japanese": "健康",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "heritage",
+    "japanese": "遺産",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "history",
+    "japanese": "歴史",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "hunger",
+    "japanese": "飢え・空腹",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "idea",
+    "japanese": "考え・アイデア",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "identity",
+    "japanese": "同一性・アイデンティティ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "imagination",
+    "japanese": "想像力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "impact",
+    "japanese": "影響・衝撃",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "importance",
+    "japanese": "重要性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "improvement",
+    "japanese": "改善",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "independence",
+    "japanese": "独立",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "industry",
+    "japanese": "産業",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "influence",
+    "japanese": "影響力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "information",
+    "japanese": "情報",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "infrastructure",
+    "japanese": "インフラ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "injury",
+    "japanese": "けが",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "innovation",
+    "japanese": "革新",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "institution",
+    "japanese": "機関・施設",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "intelligence",
+    "japanese": "知性・情報",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "interest",
+    "japanese": "興味・利子",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "issue",
+    "japanese": "問題・課題",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "journey",
+    "japanese": "旅・旅程",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "justice",
+    "japanese": "正義",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "knowledge",
+    "japanese": "知識",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "labor",
+    "japanese": "労働",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lack",
+    "japanese": "欠如・不足",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "land",
+    "japanese": "土地・陸地",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "language",
+    "japanese": "言語",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "leader",
+    "japanese": "指導者",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "liberty",
+    "japanese": "自由",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lifestyle",
+    "japanese": "生活様式",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "limit",
+    "japanese": "限界・制限",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "loss",
+    "japanese": "損失",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "material",
+    "japanese": "材料・物質",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "meaning",
+    "japanese": "意味",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "media",
+    "japanese": "メディア・媒体",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "medicine",
+    "japanese": "薬・医学",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "memory",
+    "japanese": "記憶",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "message",
+    "japanese": "メッセージ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "method",
+    "japanese": "方法",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "migration",
+    "japanese": "移住・移動",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mind",
+    "japanese": "心・精神",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "minority",
+    "japanese": "少数派",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mission",
+    "japanese": "使命・任務",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mistake",
+    "japanese": "間違い",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "model",
+    "japanese": "模型・手本",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "movement",
+    "japanese": "運動・動き",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "nature",
+    "japanese": "自然・性質",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "network",
+    "japanese": "ネットワーク",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "norm",
+    "japanese": "規範",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "obstacle",
+    "japanese": "障害・妨害",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "opportunity",
+    "japanese": "機会",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "opinion",
+    "japanese": "意見",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "order",
+    "japanese": "命令・注文・順序",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "organization",
+    "japanese": "組織",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "outcome",
+    "japanese": "結果・成果",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "patience",
+    "japanese": "忍耐",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "peace",
+    "japanese": "平和",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "period",
+    "japanese": "期間・時代",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "permission",
+    "japanese": "許可",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "policy",
+    "japanese": "政策・方針",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pollution",
+    "japanese": "汚染",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "population",
+    "japanese": "人口",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "possibility",
+    "japanese": "可能性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "poverty",
+    "japanese": "貧困",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "power",
+    "japanese": "力・権力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pressure",
+    "japanese": "圧力・プレッシャー",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pride",
+    "japanese": "誇り",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "process",
+    "japanese": "過程・プロセス",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "progress",
+    "japanese": "進歩",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "project",
+    "japanese": "計画・プロジェクト",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "proof",
+    "japanese": "証拠・証明",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "purpose",
+    "japanese": "目的",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reality",
+    "japanese": "現実",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reason",
+    "japanese": "理由・理性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "relationship",
+    "japanese": "関係",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "religion",
+    "japanese": "宗教",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "research",
+    "japanese": "研究・調査",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "resource",
+    "japanese": "資源",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "responsibility",
+    "japanese": "責任",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "result",
+    "japanese": "結果",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "revolution",
+    "japanese": "革命",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "right",
+    "japanese": "権利・正しいこと",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "risk",
+    "japanese": "リスク・危険",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "role",
+    "japanese": "役割",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rule",
+    "japanese": "規則",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "safety",
+    "japanese": "安全",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "science",
+    "japanese": "科学",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sense",
+    "japanese": "感覚・意味",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "shortage",
+    "japanese": "不足",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sign",
+    "japanese": "しるし・標識",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "skill",
+    "japanese": "技術・能力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "society",
+    "japanese": "社会",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "solution",
+    "japanese": "解決策",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "source",
+    "japanese": "源・情報源",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "species",
+    "japanese": "種（生物）",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "statement",
+    "japanese": "声明・主張",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "strategy",
+    "japanese": "戦略",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "stress",
+    "japanese": "ストレス・強調",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "structure",
+    "japanese": "構造",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "success",
+    "japanese": "成功",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "support",
+    "japanese": "支援・支持",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "symbol",
+    "japanese": "象徴",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "system",
+    "japanese": "仕組み・システム",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "talent",
+    "japanese": "才能",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "technology",
+    "japanese": "技術・テクノロジー",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "theory",
+    "japanese": "理論",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "threat",
+    "japanese": "脅威・脅し",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "trade",
+    "japanese": "貿易・取引",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "tradition",
+    "japanese": "伝統",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "trend",
+    "japanese": "傾向・トレンド",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "truth",
+    "japanese": "真実",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "understanding",
+    "japanese": "理解",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "value",
+    "japanese": "価値・価値観",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "variety",
+    "japanese": "多様性・種類",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "victim",
+    "japanese": "被害者",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "violence",
+    "japanese": "暴力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "volunteer",
+    "japanese": "ボランティア",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "waste",
+    "japanese": "廃棄物・無駄",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wealth",
+    "japanese": "富・財産",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "welfare",
+    "japanese": "福祉",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wildlife",
+    "japanese": "野生生物",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wisdom",
+    "japanese": "知恵",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "abstract",
+    "japanese": "概要・抽象概念",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accuracy",
+    "japanese": "正確さ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adaptation",
+    "japanese": "適応・改作",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "administration",
+    "japanese": "行政・管理",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adoption",
+    "japanese": "採用・養子縁組",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "agent",
+    "japanese": "代理人・要因",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "alliance",
+    "japanese": "同盟",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "alternative",
+    "japanese": "代替案",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "analysis",
+    "japanese": "分析",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "appeal",
+    "japanese": "訴え・魅力",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "application",
+    "japanese": "応募・申請・適用",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "approach",
+    "japanese": "アプローチ・方法",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "assumption",
+    "japanese": "仮定・推定",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "authority",
+    "japanese": "権威・当局",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "awareness",
+    "japanese": "意識・認識",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "breakthrough",
+    "japanese": "突破口・大発見",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "circumstance",
+    "japanese": "状況・事情",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "collaboration",
+    "japanese": "協力・共同作業",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "commitment",
+    "japanese": "献身・約束",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consequence",
+    "japanese": "結果・影響",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "context",
+    "japanese": "文脈・状況",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "contribution",
+    "japanese": "貢献",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "controversy",
+    "japanese": "論争",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "corporation",
+    "japanese": "企業・法人",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "declaration",
+    "japanese": "宣言",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dedication",
+    "japanese": "献身・情熱",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "definition",
+    "japanese": "定義",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "depression",
+    "japanese": "不況・うつ病",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "discrimination",
+    "japanese": "差別",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "distribution",
+    "japanese": "分配・流通",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "efficiency",
+    "japanese": "効率",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "emission",
+    "japanese": "排出・放出",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "expectation",
+    "japanese": "期待・予想",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "exploration",
+    "japanese": "探検・調査",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "extinction",
+    "japanese": "絶滅",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "foundation",
+    "japanese": "基盤・財団",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "gender",
+    "japanese": "性別",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "globalization",
+    "japanese": "グローバル化",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "hypothesis",
+    "japanese": "仮説",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "implication",
+    "japanese": "含意・影響",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "incentive",
+    "japanese": "動機・奨励策",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "inequality",
+    "japanese": "不平等",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "initiative",
+    "japanese": "主導権・取り組み",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "integration",
+    "japanese": "統合",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "legislation",
+    "japanese": "法律・立法",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mechanism",
+    "japanese": "仕組み・メカニズム",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mentor",
+    "japanese": "師匠・指導者",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "momentum",
+    "japanese": "勢い",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "motivation",
+    "japanese": "動機",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "obligation",
+    "japanese": "義務",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "option",
+    "japanese": "選択肢",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "participant",
+    "japanese": "参加者",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "perspective",
+    "japanese": "観点・視点",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "phenomenon",
+    "japanese": "現象",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "prejudice",
+    "japanese": "偏見",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "principle",
+    "japanese": "原則・原理",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "privilege",
+    "japanese": "特権",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "production",
+    "japanese": "生産",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "profession",
+    "japanese": "職業",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "profit",
+    "japanese": "利益",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "proposal",
+    "japanese": "提案",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "recognition",
+    "japanese": "認識・認知",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reform",
+    "japanese": "改革",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "region",
+    "japanese": "地域・地方",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "regulation",
+    "japanese": "規制・規則",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reputation",
+    "japanese": "評判",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sacrifice",
+    "japanese": "犠牲",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "satisfaction",
+    "japanese": "満足",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "significance",
+    "japanese": "重要性・意義",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "stereotype",
+    "japanese": "固定観念",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "suburb",
+    "japanese": "郊外",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sustainability",
+    "japanese": "持続可能性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "tension",
+    "japanese": "緊張",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "tolerance",
+    "japanese": "寛容さ",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "transformation",
+    "japanese": "変容・変革",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "transportation",
+    "japanese": "輸送・交通手段",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "unemployment",
+    "japanese": "失業",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "unity",
+    "japanese": "統一・団結",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "urbanization",
+    "japanese": "都市化",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "viewpoint",
+    "japanese": "視点・観点",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "vision",
+    "japanese": "ビジョン・将来像",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "vulnerability",
+    "japanese": "脆弱性",
+    "category": "名詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "able",
+    "japanese": "〜できる・有能な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "absent",
+    "japanese": "不在の・欠けている",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "accurate",
+    "japanese": "正確な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "active",
+    "japanese": "活発な・積極的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "actual",
+    "japanese": "実際の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adequate",
+    "japanese": "十分な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "advanced",
+    "japanese": "高度な・先進的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "afraid",
+    "japanese": "恐れている",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "aggressive",
+    "japanese": "攻撃的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "amazing",
+    "japanese": "驚くべき",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ambitious",
+    "japanese": "野心的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ancient",
+    "japanese": "古代の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "angry",
+    "japanese": "怒った",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "annual",
+    "japanese": "年1回の・毎年の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "anxious",
+    "japanese": "心配した・熱望している",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "appropriate",
+    "japanese": "適切な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "artificial",
+    "japanese": "人工の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "attractive",
+    "japanese": "魅力的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "available",
+    "japanese": "利用できる",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "aware",
+    "japanese": "気づいている",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "basic",
+    "japanese": "基本的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "beneficial",
+    "japanese": "有益な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "brave",
+    "japanese": "勇敢な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "brief",
+    "japanese": "短い・簡潔な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "broad",
+    "japanese": "広い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "calm",
+    "japanese": "穏やかな・落ち着いた",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "capable",
+    "japanese": "有能な・〜できる",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "careful",
+    "japanese": "注意深い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "certain",
+    "japanese": "確かな・ある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "clear",
+    "japanese": "明確な・澄んだ",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "clever",
+    "japanese": "賢い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "colorful",
+    "japanese": "色鮮やかな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "comfortable",
+    "japanese": "快適な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "common",
+    "japanese": "一般的な・共通の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "complex",
+    "japanese": "複雑な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "confident",
+    "japanese": "自信のある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "confused",
+    "japanese": "混乱した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "conscious",
+    "japanese": "意識している",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "convenient",
+    "japanese": "便利な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "correct",
+    "japanese": "正しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "creative",
+    "japanese": "創造的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "critical",
+    "japanese": "重大な・批判的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cruel",
+    "japanese": "残酷な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "curious",
+    "japanese": "好奇心旺盛な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "current",
+    "japanese": "現在の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dangerous",
+    "japanese": "危険な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "deep",
+    "japanese": "深い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dependent",
+    "japanese": "依存している",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "desperate",
+    "japanese": "必死の・絶望的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "different",
+    "japanese": "異なる",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "difficult",
+    "japanese": "難しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "direct",
+    "japanese": "直接の・率直な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "disappointed",
+    "japanese": "失望した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "diverse",
+    "japanese": "多様な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dramatic",
+    "japanese": "劇的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "eager",
+    "japanese": "熱心な・熱望している",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "effective",
+    "japanese": "効果的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "efficient",
+    "japanese": "効率的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "emotional",
+    "japanese": "感情的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "enormous",
+    "japanese": "巨大な・莫大な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "essential",
+    "japanese": "不可欠な・本質的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "evident",
+    "japanese": "明らかな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "exact",
+    "japanese": "正確な・まさに",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "excellent",
+    "japanese": "優秀な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "exciting",
+    "japanese": "わくわくする",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "expensive",
+    "japanese": "高価な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "experienced",
+    "japanese": "経験豊富な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "extreme",
+    "japanese": "極端な・激しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fair",
+    "japanese": "公平な・まあまあの",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "faithful",
+    "japanese": "忠実な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "familiar",
+    "japanese": "よく知られた・慣れた",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "famous",
+    "japanese": "有名な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "flexible",
+    "japanese": "柔軟な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "formal",
+    "japanese": "正式な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fortunate",
+    "japanese": "幸運な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "free",
+    "japanese": "自由な・無料の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "frequent",
+    "japanese": "頻繁な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "frustrated",
+    "japanese": "欲求不満の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fundamental",
+    "japanese": "根本的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "general",
+    "japanese": "一般的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "generous",
+    "japanese": "寛大な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "gentle",
+    "japanese": "穏やかな・優しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "global",
+    "japanese": "世界的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "gradual",
+    "japanese": "徐々の・緩やかな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "grateful",
+    "japanese": "感謝している",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "happy",
+    "japanese": "幸せな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "harmful",
+    "japanese": "有害な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "healthy",
+    "japanese": "健康的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "honest",
+    "japanese": "正直な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "huge",
+    "japanese": "巨大な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "humble",
+    "japanese": "謙虚な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ideal",
+    "japanese": "理想的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ignorant",
+    "japanese": "無知な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "illegal",
+    "japanese": "違法な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "immediate",
+    "japanese": "即座の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "important",
+    "japanese": "重要な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "impossible",
+    "japanese": "不可能な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "independent",
+    "japanese": "独立した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "individual",
+    "japanese": "個人の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "industrial",
+    "japanese": "産業の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "influential",
+    "japanese": "影響力のある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "innovative",
+    "japanese": "革新的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "intelligent",
+    "japanese": "知的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "interested",
+    "japanese": "興味をもった",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "international",
+    "japanese": "国際的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "jealous",
+    "japanese": "嫉妬した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "kind",
+    "japanese": "親切な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "likely",
+    "japanese": "〜しそうな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "logical",
+    "japanese": "論理的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lonely",
+    "japanese": "孤独な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "major",
+    "japanese": "主要な・大きな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mental",
+    "japanese": "精神的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "minor",
+    "japanese": "少数の・小さな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "modern",
+    "japanese": "現代的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "moral",
+    "japanese": "道徳的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "motivated",
+    "japanese": "やる気のある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mysterious",
+    "japanese": "謎めいた",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "narrow",
+    "japanese": "狭い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "natural",
+    "japanese": "自然の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "necessary",
+    "japanese": "必要な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "negative",
+    "japanese": "否定的な・マイナスの",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "nervous",
+    "japanese": "緊張した・神経質な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "obvious",
+    "japanese": "明らかな",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "official",
+    "japanese": "公式の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ordinary",
+    "japanese": "普通の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "original",
+    "japanese": "独創的な・元の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "particular",
+    "japanese": "特定の・特に",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "patient",
+    "japanese": "忍耐強い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "peaceful",
+    "japanese": "平和な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "physical",
+    "japanese": "身体的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "polite",
+    "japanese": "礼儀正しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "political",
+    "japanese": "政治的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "popular",
+    "japanese": "人気のある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "positive",
+    "japanese": "積極的な・プラスの",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "possible",
+    "japanese": "可能な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "powerful",
+    "japanese": "力強い・強力な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "practical",
+    "japanese": "実用的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "precious",
+    "japanese": "貴重な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "previous",
+    "japanese": "前の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "primary",
+    "japanese": "主要な・最初の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "productive",
+    "japanese": "生産的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "proper",
+    "japanese": "適切な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "proud",
+    "japanese": "誇りに思う",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "public",
+    "japanese": "公共の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pure",
+    "japanese": "純粋な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rapid",
+    "japanese": "速い・急速な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rare",
+    "japanese": "まれな・珍しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reasonable",
+    "japanese": "合理的な・手頃な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reliable",
+    "japanese": "信頼できる",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "remarkable",
+    "japanese": "注目すべき・際立った",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "responsible",
+    "japanese": "責任ある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "safe",
+    "japanese": "安全な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "satisfied",
+    "japanese": "満足した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "serious",
+    "japanese": "深刻な・真剣な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "significant",
+    "japanese": "重要な・重大な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "similar",
+    "japanese": "似ている",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "simple",
+    "japanese": "単純な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "skillful",
+    "japanese": "熟練した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "social",
+    "japanese": "社会的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "special",
+    "japanese": "特別な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "specific",
+    "japanese": "具体的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "strange",
+    "japanese": "奇妙な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "strict",
+    "japanese": "厳しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "strong",
+    "japanese": "強い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "successful",
+    "japanese": "成功した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sudden",
+    "japanese": "突然の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sufficient",
+    "japanese": "十分な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "suitable",
+    "japanese": "適切な・ふさわしい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "surprising",
+    "japanese": "驚くべき",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sustainable",
+    "japanese": "持続可能な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "temporary",
+    "japanese": "一時的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "terrible",
+    "japanese": "ひどい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "thoughtful",
+    "japanese": "思いやりのある・考え深い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "traditional",
+    "japanese": "伝統的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "transparent",
+    "japanese": "透明な・明快な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "typical",
+    "japanese": "典型的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "unique",
+    "japanese": "独自の・唯一の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "universal",
+    "japanese": "普遍的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "unlikely",
+    "japanese": "ありそうもない",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "unusual",
+    "japanese": "珍しい・異常な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "useful",
+    "japanese": "役立つ",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "various",
+    "japanese": "様々な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "violent",
+    "japanese": "暴力的な・激しい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "vital",
+    "japanese": "不可欠な・重要な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "vulnerable",
+    "japanese": "傷つきやすい・脆弱な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wealthy",
+    "japanese": "裕福な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "willing",
+    "japanese": "〜する意志がある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "wise",
+    "japanese": "賢明な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "absolute",
+    "japanese": "絶対的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "abundant",
+    "japanese": "豊富な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "academic",
+    "japanese": "学術的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "anonymous",
+    "japanese": "匿名の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "arbitrary",
+    "japanese": "恣意的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "authentic",
+    "japanese": "真正の・本物の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "chronic",
+    "japanese": "慢性的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "coherent",
+    "japanese": "一貫した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "competitive",
+    "japanese": "競争的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "comprehensive",
+    "japanese": "包括的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "considerable",
+    "japanese": "かなりの",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consistent",
+    "japanese": "一貫した・安定した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "controversial",
+    "japanese": "論争的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "conventional",
+    "japanese": "従来の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "cooperative",
+    "japanese": "協力的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "decisive",
+    "japanese": "決断力のある",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "devoted",
+    "japanese": "献身的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dominant",
+    "japanese": "支配的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dynamic",
+    "japanese": "活動的な・力強い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ecological",
+    "japanese": "生態学的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "economic",
+    "japanese": "経済の・経済的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "ethical",
+    "japanese": "倫理的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "excessive",
+    "japanese": "過度な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "explicit",
+    "japanese": "明示的な・露骨な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "extraordinary",
+    "japanese": "並外れた",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "genuine",
+    "japanese": "本物の・誠実な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "impartial",
+    "japanese": "公平な・偏らない",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "inevitable",
+    "japanese": "避けられない",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "initial",
+    "japanese": "最初の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "intensive",
+    "japanese": "集中的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mutual",
+    "japanese": "相互の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "neutral",
+    "japanese": "中立の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "objective",
+    "japanese": "客観的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "overwhelming",
+    "japanese": "圧倒的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "persistent",
+    "japanese": "持続的な・しつこい",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "potential",
+    "japanese": "潜在的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "profound",
+    "japanese": "深遠な・深い",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rational",
+    "japanese": "合理的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "relevant",
+    "japanese": "関連した",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "reluctant",
+    "japanese": "気が進まない",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "renewable",
+    "japanese": "再生可能な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sophisticated",
+    "japanese": "洗練された・複雑な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "subjective",
+    "japanese": "主観的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "substantial",
+    "japanese": "かなりの・実質的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "systematic",
+    "japanese": "体系的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "thorough",
+    "japanese": "徹底的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "urgent",
+    "japanese": "緊急の",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "valid",
+    "japanese": "有効な・妥当な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "voluntary",
+    "japanese": "自発的な",
+    "category": "形容詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "absolutely",
+    "japanese": "完全に・絶対に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "actually",
+    "japanese": "実は・実際に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "additionally",
+    "japanese": "さらに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adequately",
+    "japanese": "十分に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "already",
+    "japanese": "すでに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "also",
+    "japanese": "〜もまた",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "always",
+    "japanese": "いつも",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "apparently",
+    "japanese": "どうやら〜のようだ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "approximately",
+    "japanese": "おおよそ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "barely",
+    "japanese": "かろうじて",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "basically",
+    "japanese": "基本的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "carefully",
+    "japanese": "注意深く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "certainly",
+    "japanese": "確かに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "clearly",
+    "japanese": "明確に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "closely",
+    "japanese": "密接に・注意深く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "commonly",
+    "japanese": "一般的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "completely",
+    "japanese": "完全に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consequently",
+    "japanese": "その結果として",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "constantly",
+    "japanese": "絶えず",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "correctly",
+    "japanese": "正確に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "currently",
+    "japanese": "現在",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "deeply",
+    "japanese": "深く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "definitely",
+    "japanese": "確実に・絶対に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "directly",
+    "japanese": "直接に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "dramatically",
+    "japanese": "劇的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "eagerly",
+    "japanese": "熱心に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "easily",
+    "japanese": "簡単に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "effectively",
+    "japanese": "効果的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "efficiently",
+    "japanese": "効率的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "entirely",
+    "japanese": "全く・完全に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "especially",
+    "japanese": "特に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "eventually",
+    "japanese": "最終的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "exactly",
+    "japanese": "正確に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "extremely",
+    "japanese": "非常に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fairly",
+    "japanese": "かなり・公平に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "finally",
+    "japanese": "最終的に・ついに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "fortunately",
+    "japanese": "幸いにも",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "frequently",
+    "japanese": "頻繁に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "generally",
+    "japanese": "一般的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "gradually",
+    "japanese": "徐々に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "greatly",
+    "japanese": "大いに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "hardly",
+    "japanese": "ほとんど〜ない",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "highly",
+    "japanese": "非常に・高く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "honestly",
+    "japanese": "正直に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "however",
+    "japanese": "しかし",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "immediately",
+    "japanese": "すぐに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "importantly",
+    "japanese": "重要なことに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "increasingly",
+    "japanese": "ますます",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "indeed",
+    "japanese": "確かに・実に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "instead",
+    "japanese": "代わりに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "largely",
+    "japanese": "主に・大部分",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "likely",
+    "japanese": "おそらく",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mainly",
+    "japanese": "主に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "meanwhile",
+    "japanese": "その間に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "merely",
+    "japanese": "ただ〜にすぎない",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "mostly",
+    "japanese": "ほとんど・主に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "naturally",
+    "japanese": "自然に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "nearly",
+    "japanese": "ほぼ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "necessarily",
+    "japanese": "必ず・必然的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "never",
+    "japanese": "決して〜ない",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "normally",
+    "japanese": "通常は",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "obviously",
+    "japanese": "明らかに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "often",
+    "japanese": "しばしば",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "once",
+    "japanese": "かつて・一度",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "only",
+    "japanese": "〜だけ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "otherwise",
+    "japanese": "さもなければ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "overall",
+    "japanese": "全体的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "particularly",
+    "japanese": "特に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "perhaps",
+    "japanese": "おそらく",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "possibly",
+    "japanese": "もしかすると",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "precisely",
+    "japanese": "正確に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "previously",
+    "japanese": "以前に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "primarily",
+    "japanese": "主に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "probably",
+    "japanese": "おそらく",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "properly",
+    "japanese": "適切に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "quickly",
+    "japanese": "素早く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "quite",
+    "japanese": "かなり・まったく",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rapidly",
+    "japanese": "急速に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rarely",
+    "japanese": "めったに〜しない",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rather",
+    "japanese": "むしろ・どちらかといえば",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "really",
+    "japanese": "本当に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "recently",
+    "japanese": "最近",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "regularly",
+    "japanese": "定期的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "relatively",
+    "japanese": "比較的",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "repeatedly",
+    "japanese": "繰り返して",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "roughly",
+    "japanese": "おおよそ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "seldom",
+    "japanese": "めったに〜ない",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "seriously",
+    "japanese": "深刻に・真剣に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "significantly",
+    "japanese": "大幅に・かなり",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "simply",
+    "japanese": "単純に・ただ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "slightly",
+    "japanese": "わずかに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "somehow",
+    "japanese": "何らかの形で",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "sometimes",
+    "japanese": "時々",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "soon",
+    "japanese": "もうすぐ・すぐに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "specifically",
+    "japanese": "具体的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "still",
+    "japanese": "まだ・それでも",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "strongly",
+    "japanese": "強く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "suddenly",
+    "japanese": "突然",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "surprisingly",
+    "japanese": "驚いたことに",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "therefore",
+    "japanese": "それゆえ・だから",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "thoroughly",
+    "japanese": "徹底的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "together",
+    "japanese": "一緒に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "totally",
+    "japanese": "完全に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "traditionally",
+    "japanese": "伝統的に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "truly",
+    "japanese": "本当に・誠実に",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "typically",
+    "japanese": "一般的に・通常は",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "unfortunately",
+    "japanese": "残念ながら",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "usually",
+    "japanese": "通常は",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "virtually",
+    "japanese": "事実上・ほぼ",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "widely",
+    "japanese": "広く",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "yet",
+    "japanese": "まだ・しかし",
+    "category": "副詞",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "a great deal of",
+    "japanese": "多くの〜",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "a number of",
+    "japanese": "多くの〜",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "above all",
+    "japanese": "とりわけ・何よりも",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "according to",
+    "japanese": "〜によると",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "adapt to",
+    "japanese": "〜に適応する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "after all",
+    "japanese": "結局",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "agree with",
+    "japanese": "〜に同意する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "aim at",
+    "japanese": "〜を目指す",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "all at once",
+    "japanese": "突然・一度に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "apply for",
+    "japanese": "〜に申し込む",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "as a result",
+    "japanese": "その結果",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "as well as",
+    "japanese": "〜と同様に・〜のほかに",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "at first",
+    "japanese": "最初は",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "at last",
+    "japanese": "ついに",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "at least",
+    "japanese": "少なくとも",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "at once",
+    "japanese": "すぐに・同時に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "at the same time",
+    "japanese": "同時に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be able to",
+    "japanese": "〜することができる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be aware of",
+    "japanese": "〜に気づいている",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be based on",
+    "japanese": "〜に基づいている",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be concerned about",
+    "japanese": "〜を心配している",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be different from",
+    "japanese": "〜と異なる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be familiar with",
+    "japanese": "〜をよく知っている",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be fond of",
+    "japanese": "〜が好きだ",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be good at",
+    "japanese": "〜が得意だ",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be interested in",
+    "japanese": "〜に興味がある",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be made of",
+    "japanese": "〜でできている",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be proud of",
+    "japanese": "〜を誇りに思う",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be responsible for",
+    "japanese": "〜に責任がある",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be similar to",
+    "japanese": "〜と似ている",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "be used to",
+    "japanese": "〜に慣れている",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "because of",
+    "japanese": "〜のために・〜のせいで",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "bring about",
+    "japanese": "〜を引き起こす",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "by chance",
+    "japanese": "偶然に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "call for",
+    "japanese": "〜を求める",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "come across",
+    "japanese": "〜に偶然出会う",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "come true",
+    "japanese": "実現する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "come up with",
+    "japanese": "〜を考え出す",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "communicate with",
+    "japanese": "〜とコミュニケーションをとる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "compared to",
+    "japanese": "〜と比較して",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "consist of",
+    "japanese": "〜から成る",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "contribute to",
+    "japanese": "〜に貢献する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "deal with",
+    "japanese": "〜を扱う・対処する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "depend on",
+    "japanese": "〜に頼る・〜によって異なる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "despite the fact that",
+    "japanese": "〜にもかかわらず",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "due to",
+    "japanese": "〜のために・〜が原因で",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "end up",
+    "japanese": "結局〜になる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "even though",
+    "japanese": "〜にもかかわらず",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "every other day",
+    "japanese": "1日おきに",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "except for",
+    "japanese": "〜を除いて",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "face up to",
+    "japanese": "〜に向き合う",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "figure out",
+    "japanese": "〜を理解する・解決する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "find out",
+    "japanese": "〜を知る・調べる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "focus on",
+    "japanese": "〜に集中する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "for example",
+    "japanese": "例えば",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "for instance",
+    "japanese": "例えば",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "for the first time",
+    "japanese": "初めて",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "from now on",
+    "japanese": "今後は・これから",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "get along with",
+    "japanese": "〜とうまくやっていく",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "get rid of",
+    "japanese": "〜を取り除く",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "give up",
+    "japanese": "あきらめる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "go through",
+    "japanese": "〜を経験する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "grow up",
+    "japanese": "成長する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "hand in",
+    "japanese": "〜を提出する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "have a chance to",
+    "japanese": "〜する機会がある",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "have difficulty in",
+    "japanese": "〜するのが難しい",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "help A with B",
+    "japanese": "AのBを手伝う",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "hold on to",
+    "japanese": "〜にしがみつく",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "how to",
+    "japanese": "〜する方法",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in addition to",
+    "japanese": "〜に加えて",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in advance",
+    "japanese": "事前に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in common",
+    "japanese": "共通に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in conclusion",
+    "japanese": "結論として",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in contrast",
+    "japanese": "対照的に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in fact",
+    "japanese": "実は・実際には",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in general",
+    "japanese": "一般的に",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in order to",
+    "japanese": "〜するために",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in spite of",
+    "japanese": "〜にもかかわらず",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in terms of",
+    "japanese": "〜の点では",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "in the end",
+    "japanese": "結局",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "instead of",
+    "japanese": "〜の代わりに",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "keep in mind",
+    "japanese": "〜を心に留める",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "lead to",
+    "japanese": "〜につながる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "look after",
+    "japanese": "〜の世話をする",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "look at",
+    "japanese": "〜を見る",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "look for",
+    "japanese": "〜を探す",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "look forward to",
+    "japanese": "〜を楽しみに待つ",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "look up to",
+    "japanese": "〜を尊敬する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "make a difference",
+    "japanese": "変化をもたらす",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "make a living",
+    "japanese": "生計を立てる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "make an effort",
+    "japanese": "努力する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "make sense",
+    "japanese": "意味をなす",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "make use of",
+    "japanese": "〜を活用する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "more and more",
+    "japanese": "ますます多くの",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "no longer",
+    "japanese": "もはや〜ではない",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "not only A but also B",
+    "japanese": "AだけでなくBも",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "on the other hand",
+    "japanese": "一方で",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "one another",
+    "japanese": "お互いに",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "out of date",
+    "japanese": "時代遅れの",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "over and over",
+    "japanese": "何度も繰り返して",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "participate in",
+    "japanese": "〜に参加する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pay attention to",
+    "japanese": "〜に注意を払う",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "pick up",
+    "japanese": "〜を拾い上げる・上達する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "point out",
+    "japanese": "〜を指摘する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "prevent A from B",
+    "japanese": "AがBするのを防ぐ",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "put off",
+    "japanese": "〜を延期する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rather than",
+    "japanese": "〜よりもむしろ",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "refer to",
+    "japanese": "〜を参照する・〜を指す",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "rely on",
+    "japanese": "〜に頼る",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "result in",
+    "japanese": "〜という結果になる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "set up",
+    "japanese": "〜を設立する・準備する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "so that",
+    "japanese": "〜するように・〜なので",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "stand for",
+    "japanese": "〜を表す・支持する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "stand out",
+    "japanese": "目立つ",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "such as",
+    "japanese": "〜のような",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "take advantage of",
+    "japanese": "〜を利用する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "take care of",
+    "japanese": "〜の世話をする・対処する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "take part in",
+    "japanese": "〜に参加する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "thanks to",
+    "japanese": "〜のおかげで",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "think of",
+    "japanese": "〜を考える",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "throughout the world",
+    "japanese": "世界中で",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "throw away",
+    "japanese": "〜を捨てる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "try to",
+    "japanese": "〜しようとする",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "turn down",
+    "japanese": "〜を断る",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "turn into",
+    "japanese": "〜に変わる",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "used to",
+    "japanese": "かつて〜だった",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "what is more",
+    "japanese": "さらに",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "work out",
+    "japanese": "うまくいく・運動する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  },
+  {
+    "english": "worry about",
+    "japanese": "〜を心配する",
+    "category": "熟語",
+    "example": "",
+    "exampleJapanese": ""
+  }
+]
